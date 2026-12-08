@@ -4,7 +4,8 @@ Turn a topic or a recording into a written brief, then question it. Every answer
 
 **[Live demo](https://deepdive-orcin-mu.vercel.app)** with saved sample results. To create your own briefs, run the app on your computer.
 
-![The DeepDive AI home screen](docs/home.png)
+<img width="1440" height="860" alt="image" src="https://github.com/user-attachments/assets/bae0cdc0-f4b6-4acb-8b03-57ff01d62d20" />
+
 
 ## What it does
 
