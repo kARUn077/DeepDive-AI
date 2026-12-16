@@ -2,7 +2,7 @@
 
 Turn a research topic or an English recording into a brief you can ask questions about. Follow the citations to check the web sources or timestamped transcript passages behind an answer.
 
-**[Try the sample briefs](https://deepdive-orcin-mu.vercel.app)**
+**[Try the sample briefs](https://deepdiveai-ashen.vercel.app)**
 
 <img width="1800" height="1031" alt="home" src="https://github.com/user-attachments/assets/85283cee-858a-492d-9345-e41eedd368dc" />
 
